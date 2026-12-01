@@ -52,9 +52,17 @@ Models were evaluated using several classification and computational performance
 
 ## Dataset
 
-CIC IoT 2023 — a dataset containing IoT network traffic collected from various devices and environments, including benign and malicious network activity.
+## Dataset
 
-The project uses binary classification to distinguish benign traffic from malicious traffic.
+This project uses the CIC IoT 2023 dataset provided by
+the Canadian Institute for Cybersecurity at the
+University of New Brunswick.
+
+The dataset is not included in this repository.
+Users should obtain it directly from the official
+source and comply with its applicable terms.
+
+Dataset: https://www.unb.ca/cic/datasets/iotdataset-2023.html
 
 ## Project Goals
 
