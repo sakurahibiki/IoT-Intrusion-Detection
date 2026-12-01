@@ -1,5 +1,9 @@
 # AI-Powered IoT Intrusion Detection System
 
+**Author:** Adjatay Thach  
+**Dataset:** CIC IoT 2023  
+**Language:** Python
+
 ## Overview
 
 An AI-powered intrusion detection system developed in Python that uses machine learning to identify potentially malicious network traffic in Internet of Things (IoT) environments. The project utilizes the CIC IoT 2023 dataset to analyze network traffic patterns and distinguish between benign and malicious activity.
