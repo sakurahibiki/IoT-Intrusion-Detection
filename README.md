@@ -52,8 +52,6 @@ Models were evaluated using several classification and computational performance
 
 ## Dataset
 
-## Dataset
-
 This project uses the CIC IoT 2023 dataset provided by
 the Canadian Institute for Cybersecurity at the
 University of New Brunswick.
